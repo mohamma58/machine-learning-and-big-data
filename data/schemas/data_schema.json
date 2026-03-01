@@ -1,0 +1,424 @@
+{
+  "columns": [
+    {
+      "name": "ACK_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Active_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Active_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Active_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Active_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Blk_Rate_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Byts/b_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Header_Len",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_IAT_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_IAT_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_IAT_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_IAT_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_IAT_Tot",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_PSH_Flags",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Pkt_Len_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Pkt_Len_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Pkt_Len_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Pkt_Len_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Pkts/b_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Pkts/s",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_Seg_Size_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Bwd_URG_Flags",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "CWE_Flag_Count",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Down/Up_Ratio",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Dst_IP",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Dst_Port",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "ECE_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "FIN_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_Byts/s",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_Duration",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_IAT_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_IAT_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_IAT_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_IAT_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_ID",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Flow_Pkts/s",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Act_Data_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Blk_Rate_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Byts/b_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Header_Len",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_IAT_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_IAT_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_IAT_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_IAT_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_IAT_Tot",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_PSH_Flags",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Pkt_Len_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Pkt_Len_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Pkt_Len_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Pkt_Len_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Pkts/b_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Pkts/s",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Seg_Size_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_Seg_Size_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Fwd_URG_Flags",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Idle_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Idle_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Idle_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Idle_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Init_Bwd_Win_Byts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Init_Fwd_Win_Byts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Label",
+      "type": "StringType()",
+      "nullable": true
+    },
+    {
+      "name": "PSH_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Pkt_Len_Max",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Pkt_Len_Mean",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Pkt_Len_Min",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Pkt_Len_Std",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Pkt_Len_Var",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Pkt_Size_Avg",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Protocol",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "RST_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "SYN_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Src_IP",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Src_Port",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Subflow_Bwd_Byts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Subflow_Bwd_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Subflow_Fwd_Byts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Subflow_Fwd_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Timestamp",
+      "type": "StringType()",
+      "nullable": true
+    },
+    {
+      "name": "TotLen_Bwd_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "TotLen_Fwd_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Tot_Bwd_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "Tot_Fwd_Pkts",
+      "type": "DoubleType()",
+      "nullable": true
+    },
+    {
+      "name": "URG_Flag_Cnt",
+      "type": "DoubleType()",
+      "nullable": true
+    }
+  ]
+}

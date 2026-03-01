@@ -1,0 +1,30 @@
+{
+  "Logistic_Regression": {
+    "accuracy": 0.9339344291521072,
+    "f1_score": 0.9138897646398902,
+    "precision": 0.9031100733278227,
+    "recall": 0.9339344291521071,
+    "prediction_time": 0.2539684772491455
+  },
+  "Decision_Tree": {
+    "accuracy": 0.9831348498894673,
+    "f1_score": 0.9779511119863563,
+    "precision": 0.9774037060324905,
+    "recall": 0.9831348498894673,
+    "prediction_time": 0.09542584419250488
+  },
+  "Random_Forest": {
+    "accuracy": 0.9556487556157741,
+    "f1_score": 0.9438902558870003,
+    "precision": 0.939358384465465,
+    "recall": 0.9556487556157741,
+    "prediction_time": 0.06604218482971191
+  },
+  "Multilayer_Perceptron": {
+    "accuracy": 0.8507095485987306,
+    "f1_score": 0.7820856996442391,
+    "precision": 0.723706736077056,
+    "recall": 0.8507095485987306,
+    "prediction_time": 0.05256772041320801
+  }
+}

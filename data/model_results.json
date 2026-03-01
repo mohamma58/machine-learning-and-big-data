@@ -1,0 +1,47 @@
+{
+  "Logistic_Regression": {
+    "train_accuracy": 0.9344118704385983,
+    "train_f1": 0.9146349506281737,
+    "val_accuracy": 0.934299585385733,
+    "val_f1": 0.9143251924514838,
+    "val_precision": 0.9044402350478385,
+    "val_recall": 0.934299585385733,
+    "training_time": 237.71806454658508
+  },
+  "Decision_Tree": {
+    "train_accuracy": 0.983838111016219,
+    "train_f1": 0.9789984302638008,
+    "val_accuracy": 0.983632481661292,
+    "val_f1": 0.9787446282338657,
+    "val_precision": 0.9785738861787856,
+    "val_recall": 0.983632481661292,
+    "training_time": 126.82854890823364,
+    "tree_depth": 8,
+    "num_nodes": 219
+  },
+  "Random_Forest": {
+    "train_accuracy": 0.9565757413793431,
+    "train_f1": 0.9451935092101708,
+    "val_accuracy": 0.9571033700698112,
+    "val_f1": 0.945851804857683,
+    "val_precision": 0.9415711543077089,
+    "val_recall": 0.957103370069811,
+    "training_time": 142.75294065475464,
+    "num_trees": 30
+  },
+  "Multilayer_Perceptron": {
+    "train_accuracy": 0.9876222793265911,
+    "train_f1": 0.9821857185061994,
+    "val_accuracy": 0.9876191573053617,
+    "val_f1": 0.9821849931633053,
+    "val_precision": 0.9809594293732028,
+    "val_recall": 0.9876191573053617,
+    "training_time": 392.3829107284546,
+    "network_layers": [
+      88,
+      64,
+      32,
+      15
+    ]
+  }
+}

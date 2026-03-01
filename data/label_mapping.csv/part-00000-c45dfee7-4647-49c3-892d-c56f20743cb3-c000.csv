@@ -1,0 +1,17 @@
+Label,label_index
+Benign,0.0
+DDOS attack-HOIC,1.0
+DDoS attacks-LOIC-HTTP,2.0
+DoS attacks-Hulk,3.0
+Bot,4.0
+Infilteration,5.0
+SSH-Bruteforce,6.0
+DoS attacks-GoldenEye,7.0
+FTP-BruteForce,8.0
+DoS attacks-SlowHTTPTest,9.0
+DoS attacks-Slowloris,10.0
+DDOS attack-LOIC-UDP,11.0
+Brute Force -Web,12.0
+Brute Force -XSS,13.0
+SQL Injection,14.0
+Label,15.0
